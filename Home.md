@@ -54,5 +54,9 @@ Mapa Oceanic.
 ![image](https://user-images.githubusercontent.com/71662908/116827078-9d282f80-ab97-11eb-8ef7-a5dfc218f0db.png)  
 ![image](https://user-images.githubusercontent.com/71662908/116827091-ac0ee200-ab97-11eb-8a98-566aa4780613.png)  
 * Els jugadors han de prevenir que la bola toqui les part superior i inferior del mapa, en cas de que la bola toqui sera un punt per al jugador que ho acosegueixi. 
-![image](https://user-images.githubusercontent.com/71662908/116827057-871a6f00-ab97-11eb-9fd4-79d1b9262441.png)
+![image](https://user-images.githubusercontent.com/71662908/116827057-871a6f00-ab97-11eb-9fd4-79d1b9262441.png)  
+* El guanyador es el primer en arribar als 10 punts. Si es prem Cancelar es redireccionarà cap al formulari, pero si es dona a Aceptar es podra tornar a jugar.  
+![image](https://user-images.githubusercontent.com/71662908/116827200-22134900-ab98-11eb-8c6c-2248added1c3.png)  
+* Cada cop que la bola colisiona contra el jugador s'incrementa la velocitar i quan la bola arriba a una velocitat de 10 canvia la animació a una bola de foc.  
+
 
