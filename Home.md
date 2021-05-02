@@ -24,6 +24,7 @@ La pagina conte:
 * Incorpora un boto per reiniciar el joc.  
 
 * Incorpora un boto que ens mostra la informació del joc i funcionalitats.  
+![image](https://user-images.githubusercontent.com/71662908/116827355-d6ad6a80-ab98-11eb-9982-9f62cc583a59.png)  
 
 * Incorpora un marcador on es mostra la puntuació i el temps de joc.  
 ![image](https://user-images.githubusercontent.com/71662908/116826774-f68f5f00-ab95-11eb-8678-a703a3c55821.png)  
