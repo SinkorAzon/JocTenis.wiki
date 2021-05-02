@@ -30,7 +30,7 @@ La pagina conte:
 ![image](https://user-images.githubusercontent.com/71662908/116826812-37877380-ab96-11eb-876f-c274613626a1.png)
 
 * Incorpora un formulari on ens permetra configurar el joc. On:  
-* * Podem seleccionar el numero de jugadors.
+* * Podem seleccionar el numero de jugadors. Pot haver 1 o 2 jugadors. 
 ![image](https://user-images.githubusercontent.com/71662908/116826619-3570e500-ab95-11eb-8cd8-d018f11ab23b.png)  
 * * Podem seleccionar la dificultat del joc. L'unic dificultat que hi haura sera la velocitat de la bola.  
 ![image](https://user-images.githubusercontent.com/71662908/116826649-66e9b080-ab95-11eb-9a6e-79dc96c6fe7c.png)  
@@ -38,7 +38,21 @@ La pagina conte:
 ![image](https://user-images.githubusercontent.com/71662908/116826663-749f3600-ab95-11eb-81ef-114eb40e68be.png)  
 * * Podem seleccionar el mapa on jugar la partida.  
 ![image](https://user-images.githubusercontent.com/71662908/116826694-97314f00-ab95-11eb-9b11-d8feaff360d6.png)  
+Mapa Basic.  
+![image](https://user-images.githubusercontent.com/71662908/116826833-5be35000-ab96-11eb-9f0c-0149d5e87b95.png)  
+Mapa Espai.  
+![image](https://user-images.githubusercontent.com/71662908/116826885-a664cc80-ab96-11eb-9812-c65c300f8b92.png)  
+Mapa Oceanic.  
+![image](https://user-images.githubusercontent.com/71662908/116826901-bf6d7d80-ab96-11eb-900c-58cc1cb20587.png)  
+
 * * Per ultim el boto de iniciar la partida.  
 ![image](https://user-images.githubusercontent.com/71662908/116826711-aca67900-ab95-11eb-9348-7b91222eb530.png)  
 
+## Funcionalitat del joc.  
+
+* El jugador 1 utilitzar les tecles left i right, encanvi el jugador 2 utilitza a i d.  
+![image](https://user-images.githubusercontent.com/71662908/116827078-9d282f80-ab97-11eb-8ef7-a5dfc218f0db.png)  
+![image](https://user-images.githubusercontent.com/71662908/116827091-ac0ee200-ab97-11eb-8a98-566aa4780613.png)  
+* Els jugadors han de prevenir que la bola toqui les part superior i inferior del mapa, en cas de que la bola toqui sera un punt per al jugador que ho acosegueixi. 
+![image](https://user-images.githubusercontent.com/71662908/116827057-871a6f00-ab97-11eb-9fd4-79d1b9262441.png)
 
