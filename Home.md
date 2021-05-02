@@ -14,3 +14,31 @@ Un altre error es que el camp edat ha de ser un valor numeric entre 0 i 105.
 * A la part superior de la pagina web apareix un boto on mostre informació sobre el nostre Pc.  
 ![image](https://user-images.githubusercontent.com/71662908/116826437-410fdc00-ab94-11eb-8a94-67b567810a13.png)  
 
+# Pantalla del joc
+![image](https://user-images.githubusercontent.com/71662908/116826502-8d5b1c00-ab94-11eb-8fa2-39bb4c0e70a5.png)  
+
+La pagina conte:  
+
+* Incorpora un boto per tornar a la pagina principal.  
+
+* Incorpora un boto per reiniciar el joc.  
+
+* Incorpora un boto que ens mostra la informació del joc i funcionalitats.  
+
+* Incorpora un marcador on es mostra la puntuació i el temps de joc.  
+![image](https://user-images.githubusercontent.com/71662908/116826774-f68f5f00-ab95-11eb-8678-a703a3c55821.png)  
+![image](https://user-images.githubusercontent.com/71662908/116826812-37877380-ab96-11eb-876f-c274613626a1.png)
+
+* Incorpora un formulari on ens permetra configurar el joc. On:  
+* * Podem seleccionar el numero de jugadors.
+![image](https://user-images.githubusercontent.com/71662908/116826619-3570e500-ab95-11eb-8cd8-d018f11ab23b.png)  
+* * Podem seleccionar la dificultat del joc. L'unic dificultat que hi haura sera la velocitat de la bola.  
+![image](https://user-images.githubusercontent.com/71662908/116826649-66e9b080-ab95-11eb-9a6e-79dc96c6fe7c.png)  
+* * Podem seleccionar la musica de fons del joc.  
+![image](https://user-images.githubusercontent.com/71662908/116826663-749f3600-ab95-11eb-81ef-114eb40e68be.png)  
+* * Podem seleccionar el mapa on jugar la partida.  
+![image](https://user-images.githubusercontent.com/71662908/116826694-97314f00-ab95-11eb-9b11-d8feaff360d6.png)  
+* * Per ultim el boto de iniciar la partida.  
+![image](https://user-images.githubusercontent.com/71662908/116826711-aca67900-ab95-11eb-9348-7b91222eb530.png)  
+
+
