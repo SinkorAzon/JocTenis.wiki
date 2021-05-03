@@ -31,7 +31,7 @@ La pagina conte:
 ![image](https://user-images.githubusercontent.com/71662908/116826812-37877380-ab96-11eb-876f-c274613626a1.png)
 
 * Incorpora un formulari on ens permetra configurar el joc. On:  
-* * Podem seleccionar el numero de jugadors. Pot haver 1 o 2 jugadors. 
+* * Podem seleccionar el numero de jugadors. Pot haver 1 o 2 jugadors.  
 ![image](https://user-images.githubusercontent.com/71662908/116826619-3570e500-ab95-11eb-8cd8-d018f11ab23b.png)  
 * * Podem seleccionar la dificultat del joc. L'unic dificultat que hi haura sera la velocitat de la bola.  
 ![image](https://user-images.githubusercontent.com/71662908/116826649-66e9b080-ab95-11eb-9a6e-79dc96c6fe7c.png)  
@@ -54,7 +54,7 @@ Mapa Oceanic.
 * El jugador 1 utilitzar les tecles left i right, encanvi el jugador 2 utilitza a i d.  
 ![image](https://user-images.githubusercontent.com/71662908/116827078-9d282f80-ab97-11eb-8ef7-a5dfc218f0db.png)  
 ![image](https://user-images.githubusercontent.com/71662908/116827091-ac0ee200-ab97-11eb-8a98-566aa4780613.png)  
-* Els jugadors han de prevenir que la bola toqui les part superior i inferior del mapa, en cas de que la bola toqui sera un punt per al jugador que ho acosegueixi. 
+* Els jugadors han de prevenir que la bola toqui les part superior i inferior del mapa, en cas de que la bola toqui sera un punt per al jugador que ho acosegueixi.  
 ![image](https://user-images.githubusercontent.com/71662908/116827057-871a6f00-ab97-11eb-9fd4-79d1b9262441.png)  
 * El guanyador es el primer en arribar als 10 punts. Si es prem Cancelar es redireccionarà cap al formulari, pero si es dona a Aceptar es podra tornar a jugar.  
 ![image](https://user-images.githubusercontent.com/71662908/116827200-22134900-ab98-11eb-8c6c-2248added1c3.png)  
